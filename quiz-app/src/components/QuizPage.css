@@ -1,0 +1,247 @@
+.page-container {
+  min-height: 100vh;
+  background: #fff6ea;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quiz-top-header {
+  width: 100%;
+  height: 10%;
+  background: linear-gradient(45deg, #000000, #7a1212);
+  padding: 18px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #f7eedf;
+  box-shadow: 2px 2px 5px #7a1212;
+  margin-bottom: 4.5vh;
+}
+
+.user-info {
+  color: #666;
+  font-size: 1rem;
+}
+.quiz-title {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.quiz-header-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.header-btn {
+  background: #fad9b8;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: large;
+  transition: 0.3s ease;
+  color: #000;
+}
+
+.header-btn:hover {
+  background: #ff2f7d;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.quiz-card {
+  background: linear-gradient(135deg, #000000, #8b1616);
+  width: 100%;
+  max-width: 900px;
+  border-radius: 22px;
+  padding: 30px;
+  box-shadow: 10px 25px 50px rgba(0, 0, 0, 0.4);
+}
+.quiz-headers {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.quiz-headers h2 {
+  font-size: 26px;
+  margin-bottom: 5px;
+  color: #ff2f7d;
+}
+
+.user-info {
+  font-size: 18px;
+  opacity: 0.9;
+  color: #fad9b8;
+}
+
+.progress-bar {
+  height: 10px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #ff8fa3, #ff2f7d);
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.progress-text {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #989696;
+  font-size: 1rem;
+}
+
+.question {
+  font-size: 18px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  color: whitesmoke;
+}
+
+.question-section {
+  margin: 30px 0;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.option {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid transparent;
+  padding: 14px;
+  border-radius: 14px;
+  color: whitesmoke;
+  cursor: pointer;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  transition: 0.3s ease;
+  text-align: left;
+  font-size: 1rem;
+}
+
+.option:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-2px);
+  border: 2px solid #ff8fa3;
+}
+
+.option.selected {
+  background: #fad9b8;
+  color: #000;
+  border-color: #ff2f7d;
+  font-weight: 600;
+}
+
+/* OPTION LETTER */
+.option-letter {
+  background: #ff2f7d;
+  color: #fff;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+.option.selected .option-letter {
+  background: #fff;
+  color: #ff2f7d;
+}
+
+.navigation-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  gap: 15px;
+}
+.navigation-buttons .btn {
+  flex: 1;
+}
+
+.btn {
+  transition: 0.3s ease;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.navigation-buttons .btn-primary {
+  background: #ff2f7d;
+  color: #fff;
+  border: 2px solid #fad9b8;
+}
+
+.navigation-buttons .btn-secondary {
+  background: #fad9b8;
+  color: #000;
+  border: 2px solid #ff2f7d;
+}
+
+.btn-success {
+  background: #28a745;
+  color: #fff;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  opacity: 0.95;
+  box-shadow: 0 10px 20px rgba(24, 25, 27, 0.3);
+  border: 2px solid whitesmoke;
+}
+
+.answer-summary {
+  margin-top: 20px;
+  font-size: 15px;
+  opacity: 0.9;
+  text-align: right;
+  padding: 15px;
+  background: #fff;
+  border-radius: 10px;
+  color: #ff8fa3;
+  font-weight: 600;
+}
+
+.error {
+  background: #fee;
+  color: #c33;
+  padding: 12px;
+  border-radius: 8px;
+  border-left: 4px solid #c33;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .options {
+    grid-template-columns: 1fr;
+  }
+
+  .quiz-top-header {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
+}

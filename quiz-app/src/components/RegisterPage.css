@@ -1,0 +1,145 @@
+.register-wrapper {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff7ed;
+}
+
+.register-card {
+  width: 850px;
+  height: 430px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #000000 40%, #8e1616 100%);
+  border-radius: 20px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(122, 12, 46, 0.35);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+.register-left {
+  flex: 1;
+  padding: 40px;
+  backdrop-filter: blur(9px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.register-left .form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.register-left .form-group label {
+  color: #ffaaaa;
+  font-size: 1rem;
+}
+.register-left .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.register-left .input {
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid #888;
+  padding: 10px;
+  border-radius: 0;
+  font-size: 1rem;
+  color: white;
+}
+
+.register-left .input:focus {
+  border-color: #ff307c;
+  box-shadow: none;
+  outline: none;
+}
+
+.register-left .btn-primary {
+  background: linear-gradient(45deg, #ff0066, #ff1f7d);
+  padding: 12px;
+  border-radius: 25px;
+  margin-top: 10px;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.register-left .btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 0, 100, 0.5);
+}
+
+.register-left .error {
+  background: rgba(255, 80, 80, 0.2);
+  border-left: 4px solid #ff3b3b;
+  color: #ffaaaa;
+}
+
+.register-right {
+  flex: 1;
+  background: transparent;
+  color: white;
+  padding: 60px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.register-right h1 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+  color: #ff1f7d;
+}
+
+.subtitle {
+  text-align: center;
+  color: #e8c999;
+  margin-bottom: 30px;
+  font-size: 1.1rem;
+}
+
+.info-box {
+  background: #ebcf9f;
+  border-left: 5px solid #9b1717;
+  color: #000000;
+  padding: 16px 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.info-box p {
+  margin: 0 0 8px 0;
+  font-weight: 500;
+}
+
+.info-box p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .register-card {
+    flex-direction: column;
+    height: auto;
+    width: 95%;
+  }
+
+  .register-right {
+    text-align: center;
+  }
+
+  .register-left h1 {
+    text-align: center;
+  }
+}

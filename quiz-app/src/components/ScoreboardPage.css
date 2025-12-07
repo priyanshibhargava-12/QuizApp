@@ -1,0 +1,151 @@
+.scoreboard-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fff6ee;
+}
+
+.scoreboard-header {
+  width: 100%;
+  height: 10%;
+  background: linear-gradient(45deg, #000000, #7a1212);
+  padding: 18px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #f7eedf;
+  box-shadow: 2px 2px 5px #7a1212;
+  margin-bottom: 8vh;
+}
+
+.header-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #f7eedf;
+}
+
+.score-nav-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.score-nav-btn {
+  background: #fad9b8;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: large;
+  transition: 0.3s ease;
+  color: #000;
+}
+
+.score-nav-btn:hover {
+  background: #ff2f7d;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.scoreboard-card-ui {
+  width: 85%;
+  margin: 0 auto;
+  margin-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 35px;
+  background: linear-gradient(135deg, #000000, #4b0000);
+  border-radius: 28px;
+  padding: 50px 45px;
+  color: white;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.score-header {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.score-header h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: deeppink;
+}
+
+.user-name {
+  font-size: 1.2rem;
+  letter-spacing: 0.5px;
+  color: #dbd1d5;
+}
+
+.score-circle-ui {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle at top, var(--rose-pink), var(--burgundy));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: inset 15px 1px 100px rgba(182, 46, 89, 0.5);
+  animation: popIn 0.5s ease-in-out;
+}
+
+.score-value {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  color: pink;
+}
+
+.grade-message {
+  color: #c8a0a0;
+  font-weight: 600;
+  font-size: 1.1rem;
+  padding: 20px 25px;
+  margin-top: 10px;
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.stats-section {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.stat-box {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 18px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 6px 15px rgba(255, 0, 119, 0.12);
+}
+
+.stat-label {
+  font-size: 1rem;
+  opacity: 0.9;
+  color: #f7eedf;
+}
+
+.stat-value {
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: deeppink;
+}
+.stat-label.percentage {
+  padding: 9px;
+}
